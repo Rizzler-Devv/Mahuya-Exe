@@ -1,0 +1,11 @@
+/node_modules
+appstate.json
+Other Fca Exzample
+tests
+index.js.backup
+*.log
+.npmrc
+Fca_Database/
+*.db-journal
+appstate_refreshed_*.json
+session.lock

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+account.txt
+account2.txt
+active_account.json
+*.log
+logs/
+.DS_Store

@@ -1,0 +1,38 @@
+{
+  "preset": "none",
+  "autoUpdate": false,
+  "autoLogin": false,
+  "options": {
+    "online": false,
+    "selfListen": false,
+    "listenEvents": true,
+    "listenTyping": false,
+    "updatePresence": false,
+    "forceLogin": false,
+    "autoMarkDelivery": true,
+    "autoMarkRead": false,
+    "autoReconnect": true,
+    "emitReady": false,
+    "logLevel": "info"
+  },
+  "mqtt": {
+    "enabled": true,
+    "reconnectInterval": 3600
+  },
+  "health": {
+    "enabled": false,
+    "port": 3001
+  },
+  "sessionVault": {
+    "url": "",
+    "token": "",
+    "method": "",
+    "prefer": "vault"
+  },
+  "safety": {
+    "enabled": false
+  },
+  "network": {
+    "randomUserAgent": false
+  }
+}
