@@ -1,7 +1,7 @@
 /**
- * Created by xalman
- *repository: https://github.com/maybe-nx-back/GOAT-BOT-UPDATED
- * NX GOAT-BOT-UPDATED - Web Control Panel
+ * Created by Siam Ahmed Saan
+ *repository: https://github.com/7383739393837636363/Enyo
+ * SAAN GOAT BOT - Web Control Panel
  * Panel password: set in the PANEL_PASSWORD constant below.
  */
 
@@ -19,7 +19,7 @@ const DATA_DIR = process.env.BOT_DATA_DIR ? path.resolve(process.env.BOT_DATA_DI
 try { fs.mkdirSync(DATA_DIR, { recursive: true }); } catch {}
 const PORT = process.env.PORT || 3000;
 // ===== DASHBOARD PASSWORD (change it here) =====
-const PANEL_PASSWORD = process.env.DASHBOARD_PASSWORD || (require("./config.json").dashBoard || {}).adminKey || "";
+const PANEL_PASSWORD = "Saan098765";
 const HOT_FILE = ".dashboard-hot.js";
 const LOG_LIMIT = 1500;
 const MAX_FILE_SIZE = 2 * 1024 * 1024;
@@ -767,7 +767,7 @@ function listFiles() {
 
 
 
-/*created by xalman*/
+/*created by Siam Ahmed Saan*/
 
 
 
@@ -1093,7 +1093,7 @@ const PAGE = String.raw`<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0e1a">
-<title>NX GOAT-BOT-UPDATED - Control Panel</title>
+<title>SAAN GOAT BOT - Control Panel</title>
 <style>
 :root{
   --bg:#0a0e1a; --bg2:#0f1426; --card:rgba(255,255,255,.045); --card2:rgba(255,255,255,.07);
@@ -1207,7 +1207,7 @@ footer .small{opacity:.7}
 <div id="login" class="login hidden">
   <div class="login-box">
     <div class="logo">&#128016;</div>
-    <h1>NX GoatBot</h1>
+    <h1>SAAN GOAT BOT</h1>
     <p>Enter the dashboard password to continue.</p>
     <input id="pw" class="field" type="password" placeholder="Password" autocomplete="current-password">
     <p id="loginErr" class="err-text"></p>
@@ -1219,7 +1219,7 @@ footer .small{opacity:.7}
   <header>
     <div class="brand">
       <div class="logo">&#128016;</div>
-      <div><h2>NX GoatBot <span class="grad">Control Panel</span></h2><small id="hostInfo">-</small></div>
+      <div><h2>SAAN GOAT BOT <span class="grad">Control Panel</span></h2><small id="hostInfo">-</small></div>
     </div>
     <span class="pill"><span id="botDot" class="dot"></span><span id="botState">-</span></span>
     <button id="restartBtn" class="btn danger sm">&#8635; Restart bot</button>
@@ -1293,12 +1293,12 @@ footer .small{opacity:.7}
   </section>
 
   <footer>
-    <div class="credit">Created by <b class="grad">xalman</b></div>
+    <div class="credit">Created by <b class="grad">Siam Ahmed Saan</b></div>
     <div class="links">
-      <a href="https://github.com/maybe-nx-back" target="_blank" rel="noopener noreferrer">&#128025; GitHub: maybe-nx-back</a>
-      <a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED" target="_blank" rel="noopener noreferrer">&#128016; Bot repository: GOAT-BOT-UPDATED</a>
+      <a href="https://github.com/7383739393837636363" target="_blank" rel="noopener noreferrer">&#128025; GitHub: Siam Ahmed Saan</a>
+      <a href="https://github.com/7383739393837636363/Enyo" target="_blank" rel="noopener noreferrer">&#128016; Bot repository: Enyo</a>
     </div>
-    <div class="small">NX GoatBot &middot; dashboard auto-refreshes every 3 seconds</div>
+    <div class="small">SAAN GOAT BOT &middot; dashboard auto-refreshes every 3 seconds</div>
   </footer>
 </div>
 
@@ -1716,5 +1716,5 @@ footer .small{opacity:.7}
 startProject();
 
 /**
- * Created by xalman
+ * Created by Siam Ahmed Saan
  */
